@@ -153,9 +153,9 @@
 
 ---
 
-## 📺 발표 영상
+## 📺 동작 영상
 
-> **(동작 영상 링크 추가 예정)**
+> **[251205 VGA Project FPGA Drift 동작영상 보러가기](https://youtu.be/B3o3VUsi1nQ)**
 
 ---
 
